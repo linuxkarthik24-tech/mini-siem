@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini SIEM</title>
+    <meta http-equiv="refresh" content="3">
+</head>
+<body>
+    <h1>🚨 Live Alerts</h1>
+
+    <ul>
+        {% for alert in alerts %}
+            <li>{{ alert }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

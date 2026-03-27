@@ -1,0 +1,3 @@
+normal login success
+failed password attempt
+unauthorized access detected
